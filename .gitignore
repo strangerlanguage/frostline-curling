@@ -1,0 +1,5 @@
+out/
+kit.tar.gz
+best-curling-game-*/
+node_modules/
+.DS_Store
